@@ -6,7 +6,7 @@
   box-sizing: border-box;
 }
 :root {
-  /* --secondary-color: #162456; */
+  --secondary-color: #162456;
   --bg-color: linear-gradient(#032e15, #016630);
 }
 body {
